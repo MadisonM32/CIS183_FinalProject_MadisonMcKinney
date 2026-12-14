@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="screen_background">#0B1020</color>
+    <color name="navy">#101832</color>
+    <color name="blue">#4169E1</color>
+    <color name="text_primary">#EDF0FF</color>
+    <color name="text_muted">#BBC5E5</color>
+    <color name="panel">#171F37</color>
+    <color name="tile">#1B2A4B</color>
+    <color name="tile_border">#6677C9</color>
+    <color name="tile_button">#1E2C50</color>
+    <color name="tile_selected">#768198</color>
+    <color name="tile_down">#30394D</color>
+</resources>
